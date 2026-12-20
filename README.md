@@ -6,3 +6,4 @@ Bilgisayar mühendisliği ve siber güvenlik temellerine çalışırken yeni ö�
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | Linux dosya izinleri ve chmod | [linux/chmod.md](linux/chmod.md) |
